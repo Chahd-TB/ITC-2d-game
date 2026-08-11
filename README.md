@@ -23,6 +23,16 @@ C#
 
 2D assets for characters, UI, and environment
 
+# 📸 Preview
+
+
+
+https://github.com/user-attachments/assets/d082b325-4e6d-4824-92cd-d1fb3335869f
+
+
+
+
+
 # 💬 Notes
 
 This project was made as a 2 days challenge entry for ITC Club, focusing on gameplay, UI design, and 2D game logic.
